@@ -1,0 +1,18 @@
+<!doctype html>
+<html><body><h2>Program 1 - Calculator</h2>
+<input id='a' type='number'><input id='b' type='number'>
+<select id='op'><option value='add'>Add</option><option value='sub'>Subtract</option>
+<option value='mul'>Multiply</option><option value='div'>Divide</option></select>
+<button onclick="cal()">Run</button>
+<pre id='out'></pre>
+<script>
+function cal(){
+ let a=parseFloat(a.value),b=parseFloat(b.value),o=op.value,r;
+ if(isNaN(a)||isNaN(b)) r='Invalid';
+ else if(o=='add') r=a+b;
+ else if(o=='sub') r=a-b;
+ else if(o=='mul') r=a*b;
+ else if(o=='div') r=b==0?'No divide':a/b;
+ out.textContent=r;
+}
+</script></body></html>

@@ -1,0 +1,13 @@
+<!doctype html>
+<html><body><h2>Program 3 - Text Analyzer</h2>
+<textarea id='t'></textarea><button onclick='an()'>Run</button>
+<pre id='o'></pre>
+<script>
+function an(){
+ let x=t.value;
+ let w=x.match(/\b\w+\b/g)||[];
+ let s=(x.match(/[.!?]/g)||[]).length;
+ let u=[...new Set(w.map(v=>v.toLowerCase()))];
+ o.textContent='Chars:'+x.length+' Words:'+w.length+' Sentences:'+s+' Unique:'+u.join(',');
+}
+</script></body></html>

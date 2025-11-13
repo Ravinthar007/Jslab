@@ -1,0 +1,12 @@
+<!doctype html>
+<html><body><h2>Program 5 - Word Counter</h2>
+<textarea id='t' oninput='u()'></textarea>
+<pre>Chars:<span id='c'>0</span> Words:<span id='w'>0</span></pre>
+<script>
+function u(){
+ let x=t.value;
+ c.textContent=x.length;
+ let tr=x.trim();
+ w.textContent=tr?tr.split(/\s+/).length:0;
+}
+</script></body></html>

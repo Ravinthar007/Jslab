@@ -1,0 +1,10 @@
+<!doctype html>
+<html><body><h2>Program 8 - Clock</h2><div id='c'></div>
+<script>
+function u(){
+ let n=new Date(),h=n.getHours(),m=n.getMinutes(),s=n.getSeconds();
+ let ap=h>=12?'PM':'AM'; h=h%12||12;
+ c.textContent=h+':'+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')+' '+ap;
+}
+setInterval(u,1000);u();
+</script></body></html>

@@ -1,0 +1,15 @@
+<!doctype html>
+<html><body><h2>Program 4 - Validation</h2>
+<input id='n' placeholder='Name'><input id='e' placeholder='Email'>
+<input id='p' placeholder='Password'><input id='ph' placeholder='Phone'>
+<button onclick='v()'>Check</button><pre id='o'></pre>
+<script>
+function v(){
+ let r=[];
+ if(!/^[A-Za-z\s]+$/.test(n.value)) r.push('Bad name');
+ if(!/^[^@]+@[^@]+\.[^@]+$/.test(e.value)) r.push('Bad email');
+ if(!/^(?=.*[A-Z])(?=.*\d).{8,}$/.test(p.value)) r.push('Bad pass');
+ if(!/^\d{10}$/.test(ph.value)) r.push('Bad phone');
+ o.textContent=r.length?r.join('\n'):'All OK';
+}
+</script></body></html>

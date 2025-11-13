@@ -1,0 +1,11 @@
+<!doctype html>
+<html><body><h2>Program 7 - Stopwatch</h2>
+<div id='d'>00:00</div>
+<button onclick='s()'>Start</button><button onclick='st()'>Stop</button><button onclick='r()'>Reset</button>
+<script>
+let sec=0,int=null;
+function upd(){d.textContent=String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0');}
+function s(){ if(!int) int=setInterval(()=>{sec++;upd();},1000); }
+function st(){ clearInterval(int); int=null; }
+function r(){ st(); sec=0; upd(); }
+</script></body></html>

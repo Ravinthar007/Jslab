@@ -1,0 +1,13 @@
+<!doctype html>
+<html><body><h2>Program 2 - Guess</h2>
+<input id='g' type='number'><button onclick='tryg()'>Guess</button>
+<pre id='o'></pre>
+<script>
+let t=Math.floor(Math.random()*100)+1,c=0;
+function tryg(){
+ let x=parseInt(g.value); c++;
+ if(x<t) o.textContent='Low '+c;
+ else if(x>t) o.textContent='High '+c;
+ else o.textContent='Correct '+c;
+}
+</script></body></html>

@@ -1,0 +1,11 @@
+<!doctype html>
+<html><body><h2>Program 9 - Slider</h2>
+<img id='im' width='300'>
+<button onclick='p()'>Prev</button><button onclick='n()'>Next</button>
+<script>
+let arr=['https://via.placeholder.com/300x150?text=1','https://via.placeholder.com/300x150?text=2','https://via.placeholder.com/300x150?text=3'],i=0;
+function show(){im.src=arr[i];}
+function n(){i=(i+1)%arr.length;show();}
+function p(){i=(i-1+arr.length)%arr.length;show();}
+setInterval(n,3000);show();
+</script></body></html>

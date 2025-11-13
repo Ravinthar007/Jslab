@@ -1,0 +1,12 @@
+<!doctype html>
+<html><body><h2>Program 10 - Fetch</h2>
+<button onclick='f()'>Fetch</button><pre id='o'></pre>
+<script>
+function f(){
+ o.textContent='Loading...';
+ fetch('https://jsonplaceholder.typicode.com/users')
+ .then(r=>r.json())
+ .then(d=>o.textContent=d.slice(0,5).map(x=>x.name+' '+x.email).join('\n'))
+ .catch(e=>o.textContent=e);
+}
+</script></body></html>

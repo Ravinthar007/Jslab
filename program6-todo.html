@@ -1,0 +1,13 @@
+<!doctype html>
+<html><body><h2>Program 6 - ToDo</h2>
+<input id='i'><button onclick='a()'>Add</button><ul id='l'></ul>
+<script>
+function a(){
+ let v=i.value.trim(); if(!v)return;
+ let li=document.createElement('li'); li.textContent=v+' ';
+ li.onclick=()=>li.style.textDecoration=li.style.textDecoration?'':'line-through';
+ let b=document.createElement('button'); b.textContent='X';
+ b.onclick=(e)=>{e.stopPropagation(); li.remove();};
+ li.appendChild(b); l.appendChild(li); i.value='';
+}
+</script></body></html>
